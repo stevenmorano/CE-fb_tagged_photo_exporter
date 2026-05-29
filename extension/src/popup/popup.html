@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tagged Photo Exporter</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <h1>Tagged Photo Exporter</h1>
+      <p id="status">Ready for Phase 1 metadata discovery.</p>
+      <label for="sample-limit">Sample limit</label>
+      <input id="sample-limit" type="number" min="1" max="25" value="5">
+      <button id="check-page" type="button">Check Facebook Page</button>
+      <button id="run-discovery" type="button">Run Discovery Report</button>
+      <button id="run-detail-test" type="button">Test Detail Enrich</button>
+      <button id="run-limited-scanner" type="button">Run Limited Scanner</button>
+      <button id="download-metadata" type="button">Download Metadata Preview</button>
+      <button id="download-sample-export" type="button">Download Sample Export</button>
+      <button id="copy-summary" type="button" disabled>Copy Summary</button>
+      <button id="copy-report" type="button" disabled>Copy Full Report</button>
+      <pre id="output"></pre>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

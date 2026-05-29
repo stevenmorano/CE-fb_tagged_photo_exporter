@@ -1,0 +1,11 @@
+{
+  "name": "fb-tagged-photo-exporter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal-use Chrome extension for exporting Facebook tagged photos with local timestamp repair.",
+  "scripts": {
+    "check": "node scripts/check-project.js"
+  },
+  "devDependencies": {}
+}
+

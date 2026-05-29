@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  width: 340px;
+  font-family: Arial, sans-serif;
+  color: #172033;
+  background: #f5f7fb;
+}
+
+main {
+  padding: 16px;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+
+p {
+  margin: 0 0 14px;
+  line-height: 1.4;
+}
+
+label {
+  display: block;
+  margin: 0 0 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #475569;
+}
+
+input {
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  padding: 8px 10px;
+  color: #172033;
+  background: #fff;
+}
+
+button {
+  width: 100%;
+  border: 0;
+  border-radius: 6px;
+  margin-top: 8px;
+  padding: 10px 12px;
+  color: #fff;
+  background: #2563eb;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+#run-discovery {
+  background: #0f766e;
+}
+
+#run-detail-test {
+  background: #7c3aed;
+}
+
+#run-limited-scanner {
+  background: #be123c;
+}
+
+#download-metadata {
+  background: #0f172a;
+}
+
+#download-sample-export {
+  background: #9f1239;
+}
+
+#copy-summary {
+  background: #475569;
+}
+
+#copy-report {
+  background: #64748b;
+}
+
+pre {
+  min-height: 180px;
+  max-height: 420px;
+  margin: 14px 0 0;
+  padding: 10px;
+  overflow: auto;
+  border: 1px solid #d7deea;
+  border-radius: 6px;
+  background: #fff;
+  white-space: pre-wrap;
+}

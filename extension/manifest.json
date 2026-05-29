@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "Facebook Tagged Photo Exporter",
+  "version": "0.1.0",
+  "description": "Personal-use exporter for Facebook tagged photos with local metadata preservation.",
+  "permissions": [
+    "activeTab",
+    "downloads",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.facebook.com/*",
+    "https://facebook.com/*",
+    "https://*.fbcdn.net/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "src/content/page-probe.js"
+      ],
+      "matches": [
+        "https://www.facebook.com/*",
+        "https://facebook.com/*"
+      ]
+    }
+  ],
+  "background": {
+    "service_worker": "src/background/service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Tagged Photo Exporter",
+    "default_popup": "src/popup/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.facebook.com/*",
+        "https://facebook.com/*"
+      ],
+      "js": [
+        "src/content/content-script.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
