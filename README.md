@@ -16,9 +16,9 @@ Facebook photo exports often lose useful date metadata, so bulk-downloaded photo
 
 ## Current Status
 
-Phase 1 prototype is working for a limited sample. The extension can capture Facebook photo grid records, replay the photo detail GraphQL query for a small sample, build metadata, download sampled photos into a single zip, and include first-draft timestamp fixer scripts.
+The Phase 1 prototype contains a limited sampler, metadata preview, and a local ZIP export that includes first-draft timestamp repair scripts.
 
-Start next session with [Session Handoff](docs/session-handoff-2026-05-29.md).
+The five-photo result is recorded in the [May 29 handoff](docs/session-handoff-2026-05-29.md). Timestamp repair remains a separate check on disposable copies.
 
 ## Documentation
 
@@ -32,3 +32,12 @@ Start next session with [Session Handoff](docs/session-handoff-2026-05-29.md).
 ## Privacy Direction
 
 The MVP is local-first. Photos and metadata should stay on the user's computer. No cloud upload is planned for the first version.
+
+## Local verification
+
+Run `npm run check` from the repository root to verify the project layout. The unpacked extension root is [extension/](extension/). The [manual test guide](docs/manual-test.md) describes the bounded authenticated workflow. Automated scaffold and syntax checks use no live session.
+
+## Project handoff
+
+- [Project status](PROJECT_STATUS.md) records the milestone, verification, and next action.
+- [Project instructions](AGENTS.md) apply to Codex and Antigravity.
